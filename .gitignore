@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.env
+.env.*
+!.env.example
+API_KEYS_GROQ.txt
+
+# Virtual environments
+.venv
